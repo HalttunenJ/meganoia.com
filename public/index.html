@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jukka Halttunen</title>
+    <meta
+      name="description"
+      content="Jukka Halttusen teokset: romaanit, novellit ja CineActive-elokuvapäiväkirjat. Uutiset ja lukijoiden palaute."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@340;480;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#sisalto">Siirry sisältöön</a>
+    <header class="site-header">
+      <a class="wordmark" href="#/">Jukka Halttunen</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="paavalikko">
+        Valikko
+      </button>
+      <nav id="paavalikko" class="site-nav" aria-label="Päävalikko">
+        <a href="#/">Etusivu</a>
+        <a href="#/kirjailija">Kirjailija</a>
+        <a href="#/teokset">Teokset</a>
+        <a href="#/tulossa">Tulossa</a>
+        <a href="#/elokuvat">Elokuvat</a>
+        <a href="#/uutiset">Uutiset</a>
+        <a href="#/palaute">Palaute</a>
+      </nav>
+    </header>
+    <main id="sisalto" tabindex="-1"></main>
+    <footer class="site-footer">
+      <p>© <span id="copyright-year"></span> Jukka Halttunen</p>
+    </footer>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

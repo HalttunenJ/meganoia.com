@@ -1,0 +1,34 @@
+[
+  {
+    "id": "uutinen-cineactive-5",
+    "title": "CineActive 5 on ilmestynyt",
+    "date": "2026-07-02",
+    "bookId": "cineactive-5",
+    "body": "Elokuvapäiväkirjojen sarjan viides osa käsittelee uutuuksien ohella laajasti 1990-luvun elokuvaa. Mukana on 298 sivua päiväkirjamaisia arvioita, joissa elokuvan rinnalla tarkastellaan myös tallenteen teknistä laatua.",
+    "createdAt": "2026-07-02T08:00:00.000Z"
+  },
+  {
+    "id": "uutinen-kauhu",
+    "title": "Omituisia kauhutarinoita julkaistu",
+    "date": "2026-06-11",
+    "bookId": "omituisia-kauhutarinoita",
+    "body": "Neljän kauhutarinan kokoelma sijoittaa 1970- ja 1980-lukujen splatter-perinteen asetelmia myös suomalaiseen ympäristöön: järvenrantamökille, luksushuvilalle, Koillismaan maatilalle ja yhteyden etsintään menetettyjen läheisten kanssa.",
+    "createdAt": "2026-06-11T08:00:00.000Z"
+  },
+  {
+    "id": "uutinen-cineactive-4",
+    "title": "CineActive 4 avaa vuoden 2026",
+    "date": "2026-01-09",
+    "bookId": "cineactive-4",
+    "body": "Sarjan neljäs osa keskittyy uutuuksien lisäksi 1970-luvun elokuvaan. Teos jatkaa kotiteatterielämyksiin keskittyvää päiväkirjaa, jossa kritiikin muoto saa poiketa totutusta.",
+    "createdAt": "2026-01-09T08:00:00.000Z"
+  },
+  {
+    "id": "4aaec3d3-b16a-4ac8-866c-65ab3bfce09e",
+    "title": "Alphan julkaisu lykkääntyy",
+    "date": "2026-12-04",
+    "body": "Kilpa-autoilun maailmaan sijoittuvan romaanin Alpha julkaisu tulee viivästymään. Sen oli alun alkaen tarkoitus tulla saataville jo alkuvuodesta 2027. Uusi julkaisuajankohta tulee tämänhetkisen parhaan arvion mukaan olemaan joulukuu 2027.",
+    "bookId": "alpha",
+    "createdAt": "2026-12-04T18:04:55.175Z"
+  }
+]

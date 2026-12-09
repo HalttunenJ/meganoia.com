@@ -1,4 +1,5 @@
 import { inject, pageview } from "/vendor/vercel-analytics.mjs";
+import { injectSpeedInsights } from "/vendor/vercel-speed-insights.mjs";
 
 if (!["localhost", "127.0.0.1"].includes(location.hostname)) {
   inject({ mode: "production", disableAutoTrack: true });
@@ -10,4 +11,7 @@ if (!["localhost", "127.0.0.1"].includes(location.hostname)) {
 
   trackPageview();
   window.addEventListener("hashchange", trackPageview);
+
+  // Inject Speed Insights
+  injectSpeedInsights();
 }

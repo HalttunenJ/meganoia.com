@@ -61,6 +61,10 @@ const app = express();
 app.use(express.json({ limit: "32kb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
+app.get("/vendor/vercel-analytics.mjs", (_req, res) => {
+  res.sendFile(path.join(__dirname, "node_modules/@vercel/analytics/dist/index.mjs"));
+});
+
 const commentLimits = new Map();
 const COMMENT_WINDOW_MS = 10 * 60 * 1000;
 const COMMENT_LIMIT = 5;

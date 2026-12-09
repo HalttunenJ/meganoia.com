@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+if ! git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}' >/dev/null 2>&1; then
+  printf '%s\n' "Automatic push skipped: current branch has no upstream. The commit remains local." >&2
+  exit 1
+fi
+
+printf '%s\n' "Automatically pushing committed changes to the branch's upstream..."
+git push
